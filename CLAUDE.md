@@ -82,7 +82,7 @@ All documentation lives in the `docs/` folder. Always log decisions and keep doc
 
 | Repo | Domain | Firebase Hosting Site | Purpose |
 | --- | --- | --- | --- |
-| `chatixia-docs` | chatixia.net | `chatixia-ai` (default) | Landing page / marketing site (React + Vite) |
+| `chatixia-docs` | chatixia.ai | `chatixia-ai` (default) | Landing page / marketing site (React + Vite) |
 | `chatixia-blogs` | blog.chatixia.net | `chatixia-blogs` | Blog site (Astro, static generation) |
 
 All sites share the same Firebase project (`chatixia-ai`) for Auth and Firestore. See ADR-019 for the decision to separate blog from landing page.

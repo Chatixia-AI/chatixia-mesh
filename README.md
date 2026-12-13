@@ -20,7 +20,7 @@ Every part of it is written down: an 18-lesson course that walks through the sys
   <a href="docs/SYSTEM_DESIGN.md">Architecture</a> ·
   <a href="docs/ADR.md">Decisions</a> ·
   <a href="docs/THREAT_MODEL.md">Threat model</a> ·
-  <a href="https://chatixia.net?utm_source=github&utm_medium=readme">chatixia.net</a>
+  <a href="https://chatixia.ai?utm_source=github&utm_medium=readme">chatixia.ai</a>
 </p>
 
 ## What this is, and what it isn't
